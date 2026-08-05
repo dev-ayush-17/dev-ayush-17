@@ -102,23 +102,19 @@ const ayush = {
 ---
 
 <!-- GITHUB STATS -->
+<!-- GITHUB STATS -->
 <div align="center">
-
 ## ◈ &nbsp; GitHub Pulse &nbsp; ◈
-
 <br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dev-ayush-17&show_icons=true&theme=tokyonight&border_color=6C63FF&bg_color=0D0D1A&title_color=00D4FF&icon_color=00FF88&text_color=E8E8FF&hide_border=false&count_private=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dev-ayush-17&theme=tokyonight&border=6C63FF&background=0D0D1A&ring=6C63FF&fire=00FF88&currStreakLabel=00D4FF" />
-
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=dev-ayush-17&show_icons=true&theme=tokyonight&border_color=6C63FF&bg_color=0D0D1A&title_color=00D4FF&icon_color=00FF88&text_color=E8E8FF&hide_border=false" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=dev-ayush-17&theme=tokyonight&border=6C63FF&background=0D0D1A&ring=6C63FF&fire=00FF88&currStreakLabel=00D4FF" />
 <br/><br/>
-
-<img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ayush-17&layout=donut&theme=tokyonight&border_color=6C63FF&bg_color=0D0D1A&title_color=00D4FF&text_color=E8E8FF&hide_border=false&langs_count=8"/>
-&nbsp;&nbsp;
+<img width="38%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dev-ayush-17&layout=donut&theme=tokyonight&border_color=6C63FF&bg_color=0D0D1A&title_color=00D4FF&text_color=E8E8FF&hide_border=false&langs_count=8"/>
 <img width="57%" src="https://github-readme-activity-graph.vercel.app/graph?username=dev-ayush-17&bg_color=0D0D1A&color=00D4FF&line=6C63FF&point=00FF88&area=true&hide_border=false&border_color=6C63FF"/>
+&nbsp;&nbsp;
 
 </div>
-
+---
 ---
 
 <!-- FEATURED PROJECTS -->

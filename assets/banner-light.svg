@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
+  <defs>
+    <radialGradient id="obs-glow-l" cx="76%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#0E7490" stop-opacity="0.06" />
+      <stop offset="48%" stop-color="#B45309" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#F8F7F4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="obs-rule-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F2937" stop-opacity="0.28" />
+      <stop offset="62%" stop-color="#1F2937" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#1F2937" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Archival drafting-paper light base -->
+  <rect width="1200" height="280" rx="14" fill="#F8F7F4" />
+  <rect width="1200" height="280" rx="14" fill="url(#obs-glow-l)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.25" stroke="#1F2937" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <!-- Subtle drafting grid -->
+  <g stroke="#1F2937" stroke-opacity="0.045" stroke-width="1">
+    <line x1="60" y1="68" x2="1140" y2="68" />
+    <line x1="60" y1="212" x2="1140" y2="212" />
+    <line x1="760" y1="24" x2="760" y2="256" />
+    <line x1="1060" y1="24" x2="1060" y2="256" />
+  </g>
+
+  <!-- Minimal orbital astrolabe crest (right side) -->
+  <g transform="translate(972, 134)">
+    <circle r="92" stroke="#1F2937" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 8" />
+    <circle r="66" stroke="#0E7490" stroke-opacity="0.28" stroke-width="0.9" />
+    <ellipse rx="112" ry="30" transform="rotate(-17)" stroke="#92400E" stroke-opacity="0.34" stroke-width="1" />
+    <ellipse rx="84" ry="22" transform="rotate(24)" stroke="#1F2937" stroke-opacity="0.16" stroke-width="0.8" />
+    <circle cx="88" cy="-27" r="2.6" fill="#92400E" />
+    <circle cx="-54" cy="-38" r="1.8" fill="#0E7490" />
+    <circle cx="0" cy="0" r="2.2" fill="#1F2937" fill-opacity="0.75" />
+    <line x1="-122" y1="0" x2="122" y2="0" stroke="#1F2937" stroke-opacity="0.09" stroke-width="0.7" />
+    <line x1="0" y1="-108" x2="0" y2="108" stroke="#1F2937" stroke-opacity="0.09" stroke-width="0.7" />
+  </g>
+
+  <!-- Real signature SVG mark -->
+  <g transform="translate(838, 96) scale(0.185)" fill="none" stroke="#111827" stroke-opacity="0.86" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M135 380C126 398 132 428 152 417C188 392 218 315 247 237C266 180 281 115 299 105C314 108 322 145 326 190C333 300 342 420 356 520"/>
+    <path d="M342 382C305 300 240 225 116 204C185 200 260 196 330 190C420 184 525 172 550 128C565 85 510 45 445 34C390 27 310 45 232 80C130 130 45 220 35 292C33 335 90 351 200 353C330 354 480 335 640 313C820 284 960 262 1100 252C1190 243 1270 243 1350 250C1420 255 1480 260 1528 266"/>
+    <path d="M524 272C532 250 548 235 562 240C580 250 560 285 577 301C598 318 638 272 655 228C652 280 640 345 620 392C600 445 575 493 555 492C535 488 545 450 572 415C610 365 665 320 700 282C722 255 735 215 751 188C742 225 712 292 736 296C765 297 797 225 816 185C808 220 785 278 808 281C840 278 862 215 876 165C882 145 896 147 894 165C890 195 910 230 898 258C885 280 852 278 848 262C885 268 918 235 940 180C955 140 950 92 972 90C995 92 982 140 968 170C950 205 938 235 932 262C948 228 975 190 996 192C1014 198 992 232 1005 245C1015 254 1030 244 1043 232"/>
+    <path d="M1103 213h1"/><path d="M1143 205h1"/><path d="M1207 197h1"/><path d="M1276 200h1"/><path d="M1371 208h1"/><path d="M1461 213h1"/>
+  </g>
+
+  <!-- Left editorial header copy -->
+  <text x="64" y="50" fill="#0E7490" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2.2">FIELD LOG · DEV-AYUSH-17 · LBYARINTH</text>
+
+  <text x="64" y="128" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-1.6">Ayush Nag</text>
+
+  <text x="64" y="168" fill="#374151" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19.5">“Built in late-night orbits between curiosity and compiler errors.”</text>
+
+  <line x1="64" y1="202" x2="660" y2="202" stroke="url(#obs-rule-l)" stroke-width="1" />
+
+  <text x="64" y="236" fill="#4B5563" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6">NIT Patna · B.Tech CSE ’29 · AI Systems, Full-Stack &amp; WebGL · Lucknow, IN</text>
+</svg>

@@ -1,239 +1,157 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Ayush Nag — lbyarinth — Field Log" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-<!-- ANIMATED HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0F,30:6C63FF,60:00D4FF,100:00FF88&height=250&section=header&text=Ayush%20Nag%20||%20lbyarinth&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Building%20the%20Decentralized%20Web%20%7C%20CSE%20%40%20NIT%20Patna&descAlignY=58&descSize=17&animation=fadeIn&fontStyle=bold"/>
+<br />
 
-<!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Full+Stack+%2B+Blockchain+Developer;MERN+%7C+Next.js+%7C+Solidity;Web3+Builder+%40+NIT+Patna;Smart+Contracts+%7C+DeFi+%7C+dApps;Turning+Ideas+into+Onchain+Reality" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- PROFILE VIEWS + SOCIAL BADGES -->
-<p>
- 
-  <img src="https://img.shields.io/badge/Focus-Blockchain%20%2B%20Full%20Stack-00FF88?style=for-the-badge&logo=ethereum&logoColor=white"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Status-Building%20in%20Public-00D4FF?style=for-the-badge&logo=rocket&logoColor=white"/>
-</p>
-
-</div>
-
----
-
-<!-- ABOUT SECTION -->
-<div align="center">
-
-## ◈ &nbsp; `whoami` &nbsp; ◈
-
-</div>
-
-```typescript
-const ayush = {
-  name        : "Ayush Nag" {
-                  "lbyarinth" },
-  role        : "Full Stack + Blockchain Developer",
-  college     : "NIT Patna — B.Tech CSE",
-  currently   : ["Building dApps", "Learning DeFi protocols", "Shipping Full Stack projects"],
-  techFocus   : {
-    blockchain  : ["Solidity", "Hardhat", "Wagmi", "Viem", "Ethers.js"],
-    frontend    : ["Next.js", "React", "TailwindCSS", "TypeScript"],
-    backend     : ["Node.js", "Express", "MongoDB", "REST APIs"],
-  },
-  philosophy  : "Write clean code. Ship fast. Build onchain.",
-  openTo      : ["Collaborations", "Open Source", "Web3 Projects"],
-};
-```
-
-<br/>
-
----
-
-<!-- TECH STACK -->
-<div align="center">
-
-## ⬡ &nbsp; Tech Arsenal &nbsp; ⬡
-
-### ▸ Blockchain & Web3
-
-<p>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Wagmi-000000?style=for-the-badge&logo=wagmi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Viem-4F46E5?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white"/>
-</p>
-
-### ▸ Frontend
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-</p>
-
-### ▸ Backend & Database
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
-### ▸ Dev Tools & Infra
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</p>
-
-</div>
-
----
-
-<!-- GITHUB STATS -->
-<!-- GITHUB STATS -->
-<div align="center">
-## ◈ &nbsp; GitHub Pulse &nbsp; ◈
-<br/>
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=dev-ayush-17&show_icons=true&theme=tokyonight&border_color=6C63FF&bg_color=0D0D1A&title_color=00D4FF&icon_color=00FF88&text_color=E8E8FF&hide_border=false" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=dev-ayush-17&theme=tokyonight&border=6C63FF&background=0D0D1A&ring=6C63FF&fire=00FF88&currStreakLabel=00D4FF" />
-<br/><br/>
-<img width="38%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dev-ayush-17&layout=donut&theme=tokyonight&border_color=6C63FF&bg_color=0D0D1A&title_color=00D4FF&text_color=E8E8FF&hide_border=false&langs_count=8"/>
-<img width="57%" src="https://github-readme-activity-graph.vercel.app/graph?username=dev-ayush-17&bg_color=0D0D1A&color=00D4FF&line=6C63FF&point=00FF88&area=true&hide_border=false&border_color=6C63FF"/>
-&nbsp;&nbsp;
-
-</div>
----
----
-
-<!-- FEATURED PROJECTS -->
-<div align="center">
-
-## ⬡ &nbsp; Featured Builds &nbsp; ⬡
-
-<sub>Stuff I've actually shipped</sub>
-
-</div>
-
-<br/>
-
-> 🚧 **Project previews dropping here soon — stay tuned**
-
-<!-- 
-=========================================================
-  HOW TO USE THIS SECTION:
-  Replace each card below with your actual project info.
-  Add a screenshot/gif as preview image.
-=========================================================
+## 01 · Dossier
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">🔗 Project One</h3>
-      <div align="center">
-        <a href="YOUR_LIVE_LINK" target="_blank">
-          <img src="YOUR_SCREENSHOT_URL" width="100%" alt="Project One Preview"/>
-        </a>
-        <br/><br/>
-        <p>
-          <a href="YOUR_REPO_LINK"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github"/></a>
-          <a href="YOUR_LIVE_LINK"><img src="https://img.shields.io/badge/Live-00D4FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-        </p>
-        <p><strong>Solidity · Next.js · Wagmi · Hardhat</strong></p>
-        <p>Short punchy description of what this does onchain.</p>
-      </div>
+    <td width="196" valign="top" align="center">
+      <img src="./assets/portrait-bust.png" width="176" alt="Ayush Nag" />
     </td>
-    <td width="50%">
-      <h3 align="center">🔗 Project Two</h3>
-      <div align="center">
-        <a href="YOUR_LIVE_LINK" target="_blank">
-          <img src="YOUR_SCREENSHOT_URL" width="100%" alt="Project Two Preview"/>
-        </a>
-        <br/><br/>
-        <p>
-          <a href="YOUR_REPO_LINK"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github"/></a>
-          <a href="YOUR_LIVE_LINK"><img src="https://img.shields.io/badge/Live-00D4FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-        </p>
-        <p><strong>MERN · TypeScript · REST API</strong></p>
-        <p>Short punchy description of this full stack app.</p>
-      </div>
+    <td valign="top">
+      <p>
+        I'm <strong>Ayush Nag</strong> (<code>lbyarinth</code>), a second-year Computer Science undergraduate at <strong>NIT Patna</strong> learning by building, breaking, and shipping real software in public.
+      </p>
+      <p>
+        I gravitate toward the messy middle where AI meets usable products: multi-agent workflows with LangGraph, Graph RAG tracing in Neo4j, local-first tools running through Whisper and Ollama, and full-stack web apps in TypeScript, React, and FastAPI. Lately I've been exploring blockchain systems and custom WebGL shaders.
+      </p>
+      <p>
+        Still early — a <strong>1st-prize CIL-iMIN Hackathon</strong> win pushed me to keep building things that actually hold up under edge cases.
+      </p>
+      <p>
+        <a href="https://portfolio-tan-three-4z2y9qbn33.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+        <a href="https://portfolio-tan-three-4z2y9qbn33.vercel.app/Ayush_Nag_resume.pdf"><strong>Resume (PDF)</strong></a> &nbsp;·&nbsp;
+        <a href="https://www.linkedin.com/in/ayush-nag-21324a314"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+        <a href="mailto:dev.ayush.1701@gmail.com"><strong>Email</strong></a>
+      </p>
+      <sub><code>NIT Patna · B.Tech CSE '29 · CGPA 9.15</code> &nbsp;·&nbsp; <code>Lucknow / Patna, IN</code> &nbsp;·&nbsp; <code>Open to Summer Internships</code></sub>
     </td>
   </tr>
 </table>
 
--->
+---
+
+## 02 · Bench & Instruments
+
+What actually stays open in my terminal and editor.
+
+| Layer | Tools in rotation |
+| :--- | :--- |
+| **Syntax & Core** | Python · TypeScript · JavaScript · C++ · C · Java · SQL · Solidity · DSA |
+| **Interface & Motion** | React 19 · Next.js · Vite · Tailwind CSS · Three.js · React Three Fiber · GLSL · GSAP · Lenis |
+| **Engines & Persistence** | FastAPI · Node.js · Express · Django · Socket.IO · PostgreSQL (`pgvector`) · Neo4j (`Cypher`) · MongoDB · Redis · Prisma · Drizzle |
+| **Applied Intelligence** | LangGraph · LangChain · RAG · Graph RAG · Whisper · Ollama · OpenAI · Gemini · Claude / MCP |
+| **Orbit & Tooling** | Docker · Linux · Git · GitHub Actions · Vercel · Railway · Render · Playwright |
 
 ---
 
-<!-- CURRENT FOCUS -->
+## 03 · The Observatory
+
+A curated shelf of things I built — shipped fast, broke honestly, fixed cleaner.
+
+| System | What it does | Stack | Access |
+| :--- | :--- | :--- | :--- |
+| **Cosmos** | Orbital portfolio with a raymarched 23° black hole, 42k-particle stardust portrait, GSAP DrawSVG signature & 3D orrery | React 19 · Three.js · GLSL · GSAP | [Live](https://portfolio-tan-three-4z2y9qbn33.vercel.app) · [Source](https://github.com/dev-ayush-17/cosmos) |
+| **ChainSight** | Graph RAG supply-chain risk copilot tracing indirect disruption ripples across supplier tiers | Python · Neo4j · Cypher | [Source](https://github.com/dev-ayush-17/ChainSight) |
+| **Helix** | Local-first AI engineering platform for code understanding and autonomous developer workflows | Python · Local AI | [Source](https://github.com/dev-ayush-17/Helix) |
+| **CodeAtlas** | Clones any GitHub repository, indexes the codebase, and answers questions over it with RAG | TypeScript · RAG | [Source](https://github.com/dev-ayush-17/CodeAtlas) |
+| **Chronicle** | Immutable, timestamped evidence lodging built for journalists, activists, and whistleblowers | TypeScript · React | [Live](https://chronicle-web-ten.vercel.app) · [Source](https://github.com/dev-ayush-17/Chronicle) |
+| **SonoScribe** | Open-source meeting assistant running fully on-device — no audio or transcript leaves the machine | Python · Whisper · Ollama | [Source](https://github.com/dev-ayush-17/SonoScribe) |
+| **WebMorph** | Self-healing scraper wrapper with single-command CLI execution for resilient extraction | JavaScript · Node.js | [Live](https://web-morph-ruby.vercel.app) · [Source](https://github.com/dev-ayush-17/WebMorph) |
+| **AlgoArena** | Machine learning metrics benchmark comparing models and algorithms side by side | Python · Jupyter | [Live](https://algo-arena-lyart.vercel.app) · [Source](https://github.com/dev-ayush-17/AlgoArena) |
+| **AgentDesk** | Four-agent support copilot (router, retriever, responder, escalation) with human handoff on low confidence | LangGraph · FastAPI · pgvector | Featured build |
+| **TalentMatch** | Explainable AI resume & job matching engine across 9 JWT-secured endpoints (`< 200 ms`) | FastAPI · PostgreSQL · Next.js | Featured build |
+| **MechaniCA** | Mobile motoservice marketplace app built for local discovery and bookings | Dart · Flutter | [Source](https://github.com/dev-ayush-17/MechaniCA) |
+| **LockMySeat** | Event management and seat booking platform | Java | [Source](https://github.com/dev-ayush-17/LockMySeat) |
+
+---
+
+## 04 · Flight Log
+
+| Orbit | Entry | Notes |
+| :--- | :--- | :--- |
+| `2025 – 2029` | **B.Tech in Computer Science & Engineering** · NIT Patna | CGPA `9.15 / 10` |
+| `1st Prize` | **Winner — CIL-iMIN Hackathon** | Architected, shipped, and pitched a full-stack AI build under hackathon constraints |
+| `Current` | **Team Lead, App Dev Team Native** · Web n Coding Club | Leading student mobile app engineering at NIT Patna |
+| `2026` | **Sponsorship Team** · TATVA 2026 | Annual Sports & Cultural Fest, NIT Patna |
+| `2022 – 2024` | **RLB Sr. Secondary School** | CBSE Class XII `95%` · Class X `97%` |
+
+---
+
+## 05 · Live Telemetry
+
 <div align="center">
 
-## ◈ &nbsp; Currently &nbsp; ◈
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=dev-ayush-17&show_icons=true&hide_border=false&bg_color=0d1117&title_color=d4a574&text_color=c9d1d9&icon_color=7dd3d8&border_color=21262d&border_radius=10&include_all_commits=true"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api?username=dev-ayush-17&show_icons=true&hide_border=false&bg_color=f8f7f4&title_color=92400e&text_color=1f2937&icon_color=0e7490&border_color=d1d5db&border_radius=10&include_all_commits=true"
+  />
+  <img alt="GitHub Stats" height="168" src="https://github-readme-stats.vercel.app/api?username=dev-ayush-17&show_icons=true&bg_color=0d1117&title_color=d4a574&text_color=c9d1d9&icon_color=7dd3d8&border_color=21262d&border_radius=10&include_all_commits=true" />
+</picture>
+&nbsp;
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ayush-17&layout=compact&langs_count=6&bg_color=0d1117&title_color=d4a574&text_color=c9d1d9&border_color=21262d&border_radius=10"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ayush-17&layout=compact&langs_count=6&bg_color=f8f7f4&title_color=92400e&text_color=1f2937&border_color=d1d5db&border_radius=10"
+  />
+  <img alt="Top Languages" height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ayush-17&layout=compact&langs_count=6&bg_color=0d1117&title_color=d4a574&text_color=c9d1d9&border_color=21262d&border_radius=10" />
+</picture>
+
+<br />
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=dev-ayush-17&theme=transparent&hide_border=false&background=0d1117&border=21262d&stroke=21262d&ring=7dd3d8&fire=d4a574&currStreakLabel=d4a574&sideLabels=c9d1d9&currStreakNum=f0eee9&sideNums=f0eee9&dates=8b949e&border_radius=10"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://streak-stats.demolab.com?user=dev-ayush-17&theme=transparent&hide_border=false&background=f8f7f4&border=d1d5db&stroke=d1d5db&ring=0e7490&fire=92400e&currStreakLabel=92400e&sideLabels=374151&currStreakNum=111827&sideNums=111827&dates=6b7280&border_radius=10"
+  />
+  <img alt="GitHub Streak" height="160" src="https://streak-stats.demolab.com?user=dev-ayush-17&theme=transparent&background=0d1117&border=21262d&stroke=21262d&ring=7dd3d8&fire=d4a574&currStreakLabel=d4a574&sideLabels=c9d1d9&currStreakNum=f0eee9&sideNums=f0eee9&dates=8b949e&border_radius=10" />
+</picture>
 
 </div>
 
-<table align="center">
-  <tr>
-    <td>🔭</td>
-    <td><strong>Building</strong></td>
-    <td>dApps with Next.js + Wagmi + Solidity</td>
-  </tr>
-  <tr>
-    <td>📖</td>
-    <td><strong>Learning</strong></td>
-    <td>DeFi protocols, Viem internals, Hardhat</td>
-  </tr>
-  <tr>
-    <td>🤝</td>
-    <td><strong>Open to</strong></td>
-    <td>Web3 collabs, open source, hackathons</td>
-  </tr>
-  <tr>
-    <td>⚡</td>
-    <td><strong>Fact</strong></td>
-    <td>I think in components and dream in smart contracts</td>
-  </tr>
-</table>
+<sub>Last synced snapshot (Dec 2026): <code>621</code> contributions · <code>TypeScript 29.1%</code> · <code>Python 26.1%</code> · <code>Dart 15.1%</code> · <code>Jupyter 10.1%</code> · <code>HTML 8.8%</code> · <code>JavaScript 4.7%</code></sub>
 
 ---
 
-<!-- CONNECT -->
+## 06 · The Contribution Serpent
+
 <div align="center">
-
-## ⬡ &nbsp; Let's Connect &nbsp; ⬡
-
-<sub>Find me across the web</sub>
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](#)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](#)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
-
-<br/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-ayush-17/dev-ayush-17/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-ayush-17/dev-ayush-17/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Serpent eating the commit grid" src="https://raw.githubusercontent.com/dev-ayush-17/dev-ayush-17/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
----
+<br />
 
-<!-- FOOTER -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,40:00D4FF,70:6C63FF,100:0A0A0F&height=120&section=footer"/>
-
-<sub>Built with 🔮 by lbyarinth &nbsp;·&nbsp; <em>Every great dApp starts with a single commit.</em></sub>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mark-light.svg" />
+    <img alt="lbyarinth astrolabe mark" src="./assets/mark-dark.svg" width="44" />
+  </picture>
+  <br />
+  <sub>
+    <i>Working and readable beats clever. If I can't explain it, I don't ship it.</i><br />
+    <code>dev-ayush-17</code> · <code>lbyarinth</code>
+  </sub>
 </div>

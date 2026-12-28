@@ -6,15 +6,15 @@
 
 <br />
 
-## 01 · Dossier
+## Dossier
 
-Hey there, I'm **Ayush**, a second-year Computer Science undergraduate at **NIT Patna** learning by building, breaking, and shipping real software in public.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dossier-light.svg" />
+  <img alt="Ayush Nag — Profile Brief" src="./assets/dossier-dark.svg" width="100%" />
+</picture>
 
-I gravitate toward the messy middle where AI meets usable products: multi-agent workflows, local-first tools, and full-stack web apps, and exploring the world of latest tools and technologies. Also have my hands laid on Blockchain incorporated softwares, Machine Learning and Deep Learning.
-
-Still early — a **1st-prize CIL-iMIN Hackathon** win pushed me to keep building things that actually hold up under edge cases.
-
-<p>
+<p align="center">
   <a href="https://astral-ayush.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://astral-ayush.vercel.app/Ayush_Nag_resume.pdf"><strong>Resume (PDF)</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ayush-nag-21324a314"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
@@ -23,7 +23,7 @@ Still early — a **1st-prize CIL-iMIN Hackathon** win pushed me to keep buildin
 
 ---
 
-## 02 · Bench & Instruments
+## Bench & Instruments
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
@@ -33,40 +33,37 @@ Still early — a **1st-prize CIL-iMIN Hackathon** win pushed me to keep buildin
 
 ---
 
-## 03 · The Observatory
+## The Observatory
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/dev-ayush-17/ChainSight">
-        <img src="./assets/card-chainsight.svg" alt="ChainSight — Graph RAG Supply Chain Risk Copilot" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/dev-ayush-17/Helix">
-        <img src="./assets/card-helix.svg" alt="Helix — Local-First AI Engineering Platform" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/dev-ayush-17/CodeAtlas">
-        <img src="./assets/card-codeatlas.svg" alt="CodeAtlas — AI GitHub Repository Intelligence" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://chronicle-web-ten.vercel.app">
-        <img src="./assets/card-chronicle.svg" alt="Chronicle — Immutable Timestamped Evidence Lodging" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/dev-ayush-17/ChainSight">
+    <img src="./assets/card-chainsight.svg" alt="ChainSight — Graph RAG Supply Chain Risk Copilot" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/dev-ayush-17/Helix">
+    <img src="./assets/card-helix.svg" alt="Helix — Local-First AI Engineering Platform" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/dev-ayush-17/CodeAtlas">
+    <img src="./assets/card-codeatlas.svg" alt="CodeAtlas — AI GitHub Repository Intelligence" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://chronicle-web-ten.vercel.app">
+    <img src="./assets/card-chronicle.svg" alt="Chronicle — Immutable Timestamped Evidence Lodging" width="100%" />
+  </a>
+</p>
 
 <sub>Also in orbit: <strong><a href="https://github.com/dev-ayush-17/SonoScribe">SonoScribe</a></strong> — private, on-device meeting transcription and summaries via Whisper &amp; Ollama (no cloud APIs).</sub>
 
 ---
 
-## 04 · Live Telemetry
+## Live Telemetry
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />

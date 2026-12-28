@@ -1,45 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 168" width="960" height="168" fill="none">
-  
-      <defs>
-        <pattern id="pat-chronicle" width="32" height="16" patternUnits="userSpaceOnUse">
-          <line x1="0" y1="8" x2="32" y2="8" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="0.7"/>
-        </pattern>
-      </defs>
-      <rect width="960" height="168" rx="12" fill="#0A0F16"/>
-      <rect width="960" height="168" rx="12" fill="url(#pat-chronicle)"/>
-      <circle cx="850" cy="84" r="110" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="2 6"/>
-  <rect x="0.75" y="0.75" width="958.5" height="166.5" rx="11.25" stroke="#262D37" stroke-width="1.25"/>
-  <!-- Corner registration ticks -->
-  <g stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2">
-    <path d="M12 24 V12 H24"/>
-    <path d="M12 144 V156 H24"/>
-  </g>
-  <rect x="0" y="34" width="3" height="100" rx="1.5" fill="#38BDF8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 408" width="960" height="408" fill="none">
+  <defs>
+    <pattern id="g-chronicle" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.8" fill="none"/>
+    </pattern>
+  </defs>
 
-  <!-- Right divider & bespoke schematic -->
-  <line x1="734" y1="22" x2="734" y2="146" stroke="#21262D" stroke-width="1"/>
-  
-      <g transform="translate(756, 24)" fill="none" stroke-linecap="round">
-        <circle cx="92" cy="58" r="46" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 6"/>
-        <circle cx="92" cy="58" r="31" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.3"/>
-        <circle cx="92" cy="58" r="17" stroke="#F0EEE9" stroke-opacity="0.32" stroke-width="1"/>
-        <path d="M84 58 L90 64 L102 52" stroke="#38BDF8" stroke-width="2.4" stroke-linejoin="round"/>
-        <line x1="92" y1="4" x2="92" y2="14" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.3"/>
-        <line x1="92" y1="102" x2="92" y2="112" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.3"/>
-        <line x1="38" y1="58" x2="48" y2="58" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2"/>
-        <line x1="136" y1="58" x2="146" y2="58" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2"/>
-        <text x="92" y="124" text-anchor="middle" fill="#38BDF8" fill-opacity="0.65" font-family="ui-monospace,monospace" font-size="8.5" letter-spacing="1.2">SEALED TIMESTAMP</text>
-      </g>
+  <rect width="960" height="408" rx="16" fill="#0B0E14"/>
+  <rect width="960" height="408" rx="16" fill="url(#g-chronicle)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="406.5" rx="15.25" stroke="#222730" stroke-width="1.5"/>
 
-  <!-- Left editorial content -->
-  <text x="28" y="35" fill="#38BDF8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.5">VERIFIABLE SYSTEMS</text>
-  <text x="716" y="35" text-anchor="end" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">Live site ↗</text>
+  <!-- Eyebrow pill -->
+  <rect x="44" y="34" width="222" height="28" rx="14" fill="#11161F" stroke="#262D38" stroke-width="1"/>
+  <circle cx="60" cy="48" r="3.5" fill="#38BDF8"/>
+  <text x="72" y="51.5" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2">VERIFIABLE SYSTEMS · LIVE</text>
 
-  <text x="28" y="63" fill="#F0EEE9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.25">Chronicle</text>
-  <text x="28" y="81" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">Immutable evidence lodging</text>
+  <!-- Large crisp title + colored dot -->
+  <text x="44" y="114" fill="#F3F4F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2">Chronicle<tspan fill="#38BDF8"> .</tspan></text>
 
-  <text x="28" y="102" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">Tamper-evident, timestamped records for journalists &amp; whistleblowers.</text>
-  <text x="28" y="118" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.4">Structured high-trust verification workflow deployed live on Vercel.</text>
+  <!-- Subtitle -->
+  <text x="44" y="144" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="15.5">Immutable, timestamped evidence lodging for high-trust reporting.</text>
 
-  <rect x="28" y="128" width="82" height="22" rx="11" fill="#12171F" stroke="#28303D" stroke-width="1"/><text x="69.0" y="142.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">TypeScript</text><rect x="118" y="128" width="58" height="22" rx="11" fill="#12171F" stroke="#28303D" stroke-width="1"/><text x="147.0" y="142.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">React</text><rect x="184" y="128" width="58" height="22" rx="11" fill="#12171F" stroke="#28303D" stroke-width="1"/><text x="213.0" y="142.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Vercel</text>
+  <!-- Feature rows -->
+  <rect x="44" y="166" width="168" height="28" rx="7" fill="#11161F" stroke="#232934" stroke-width="1"/><circle cx="60" cy="180" r="3.2" fill="#38BDF8"/><text x="72" y="183.5" fill="#E6EDF3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">IMMUTABLE LOG</text><text x="232" y="184" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="14">Tamper-evident submissions built for journalists &amp; whistleblowers.</text><rect x="44" y="206" width="168" height="28" rx="7" fill="#11161F" stroke="#232934" stroke-width="1"/><circle cx="60" cy="220" r="3.2" fill="#10B981"/><text x="72" y="223.5" fill="#E6EDF3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">TIMESTAMPED</text><text x="232" y="224" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="14">Preserves sensitive records with clear cryptographic integrity.</text><rect x="44" y="246" width="168" height="28" rx="7" fill="#11161F" stroke="#232934" stroke-width="1"/><circle cx="60" cy="260" r="3.2" fill="#F59E0B"/><text x="72" y="263.5" fill="#E6EDF3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">VERIFICATION</text><text x="232" y="264" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="14">Structured audit trails designed for accountability and trust.</text><rect x="44" y="286" width="168" height="28" rx="7" fill="#11161F" stroke="#232934" stroke-width="1"/><circle cx="60" cy="300" r="3.2" fill="#A78BFA"/><text x="72" y="303.5" fill="#E6EDF3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" font-weight="600" letter-spacing="0.8">LIVE ON EDGE</text><text x="232" y="304" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="14">Clean TypeScript web app deployed and live on Vercel.</text>
+
+  <!-- Stack pills -->
+  <rect x="44" y="336" width="113" height="28" rx="14" fill="#12161E" stroke="#272D38" stroke-width="1"/><circle cx="59" cy="350" r="3.8" fill="#3B82F6"/><text x="70" y="354" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">TypeScript</text><rect x="167" y="336" width="78" height="28" rx="14" fill="#12161E" stroke="#272D38" stroke-width="1"/><circle cx="182" cy="350" r="3.8" fill="#38BDF8"/><text x="193" y="354" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">React</text><rect x="255" y="336" width="83" height="28" rx="14" fill="#12161E" stroke="#272D38" stroke-width="1"/><circle cx="270" cy="350" r="3.8" fill="#F3F4F6"/><text x="281" y="354" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">Vercel</text>
+
+  <!-- Bottom link row -->
+  <line x1="44" y1="376" x2="916" y2="376" stroke="#181D25" stroke-width="1"/>
+  <text x="44" y="395" fill="#E6EDF3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="1.2">OPEN LIVE SITE</text>
+  <text x="234" y="395" fill="#38BDF8" font-family="-apple-system,sans-serif" font-size="13">↗</text>
+  <text x="256" y="395" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5">chronicle-web-ten.vercel.app</text>
 </svg>

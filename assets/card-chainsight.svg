@@ -1,23 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" width="960" height="158" fill="none">
-  <rect width="960" height="158" rx="10" fill="#0D1117"/>
-  <rect x="0.75" y="0.75" width="958.5" height="156.5" rx="9.25" stroke="#252B33" stroke-width="1.2"/>
-  <rect x="0" y="20" width="2.5" height="118" rx="1.25" fill="#D4A574" fill-opacity="0.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" width="960" height="160" fill="none">
+  <rect width="960" height="160" rx="12" fill="#0D1117"/>
+  <rect x="0.75" y="0.75" width="958.5" height="158.5" rx="11.25" stroke="#252B33" stroke-width="1.25"/>
+  <rect x="0" y="22" width="3" height="116" rx="1.5" fill="#F59E0B"/>
 
-  <!-- Header row -->
-  <text x="26" y="34" fill="#F0EEE9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2">ChainSight</text>
-  <text x="132" y="33" fill="#6E7681" font-family="-apple-system,sans-serif" font-size="12">·</text>
-  <text x="144" y="33" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="12">Supply-chain risk copilot</text>
+  <!-- Right divider & bespoke schematic -->
+  <line x1="744" y1="22" x2="744" y2="138" stroke="#1C2128" stroke-width="1"/>
+  
+      <g transform="translate(765, 22)" stroke-linecap="round">
+        <circle cx="96" cy="58" r="46" stroke="#F59E0B" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 5"/>
+        <circle cx="96" cy="58" r="28" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1"/>
+        <line x1="28" y1="26" x2="72" y2="54" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.2"/>
+        <line x1="28" y1="88" x2="72" y2="62" stroke="#9CA3AF" stroke-opacity="0.4" stroke-width="1.2"/>
+        <line x1="72" y1="58" x2="124" y2="30" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.3"/>
+        <line x1="72" y1="58" x2="132" y2="66" stroke="#FB7185" stroke-opacity="0.65" stroke-width="1.3"/>
+        <line x1="124" y1="30" x2="154" y2="48" stroke="#9CA3AF" stroke-opacity="0.35" stroke-width="1"/>
+        <line x1="132" y1="66" x2="154" y2="48" stroke="#9CA3AF" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="28" cy="26" r="5" fill="#161B22" stroke="#F59E0B" stroke-width="1.5"/>
+        <circle cx="28" cy="88" r="4.5" fill="#161B22" stroke="#9CA3AF" stroke-width="1.3"/>
+        <circle cx="72" cy="58" r="7" fill="#F59E0B"/>
+        <circle cx="124" cy="30" r="5" fill="#161B22" stroke="#FBBF24" stroke-width="1.5"/>
+        <circle cx="132" cy="66" r="5.5" fill="#161B22" stroke="#FB7185" stroke-width="1.5"/>
+        <circle cx="154" cy="48" r="4" fill="#161B22" stroke="#9CA3AF" stroke-width="1.2"/>
+      </g>
 
-  <text x="846" y="32" text-anchor="end" fill="#D4A574" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.2">GRAPH RAG</text>
-  <text x="934" y="33" text-anchor="end" fill="#B1BAC4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">Source ↗</text>
+  <!-- Left editorial content -->
+  <text x="26" y="34" fill="#F59E0B" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.4">GRAPH RAG</text>
+  <text x="724" y="34" text-anchor="end" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">View source ↗</text>
 
-  <line x1="26" y1="46" x2="934" y2="46" stroke="#1C2128" stroke-width="1"/>
+  <text x="26" y="61" fill="#F0EEE9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.25">ChainSight</text>
+  <text x="26" y="79" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">Supply-chain risk copilot</text>
 
-  <!-- Detailed description & architecture bullets -->
-  <text x="26" y="68" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="12.2">Models suppliers, components, and multi-tier dependencies in a Neo4j knowledge graph.</text>
-  <text x="26" y="89" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5">• Cypher traversals across indirect supplier tiers paired with vector retrieval</text>
-  <text x="26" y="108" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5">• Feeds graph-grounded context to an LLM for structured disruption-impact analysis</text>
+  <text x="26" y="99" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">Models suppliers, components &amp; multi-tier dependencies in Neo4j.</text>
+  <text x="26" y="114" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.4">Cypher traversals + vector retrieval feed grounded LLM impact reports.</text>
 
-  <!-- Stack pills -->
-  <rect x="26" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="54.5" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Python</text><rect x="91" y="122" width="56" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="119.0" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Neo4j</text><rect x="155" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="183.5" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Cypher</text><rect x="220" y="122" width="75" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="257.5" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Graph RAG</text><rect x="303" y="122" width="100" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="353.0" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Vector Search</text>
+  <rect x="26" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="54.5" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Python</text><rect x="91" y="122" width="56" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="119.0" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Neo4j</text><rect x="155" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="183.5" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Cypher</text><rect x="220" y="122" width="75" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="257.5" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Graph RAG</text>
 </svg>

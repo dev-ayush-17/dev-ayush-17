@@ -1,23 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" width="960" height="158" fill="none">
-  <rect width="960" height="158" rx="10" fill="#0D1117"/>
-  <rect x="0.75" y="0.75" width="958.5" height="156.5" rx="9.25" stroke="#252B33" stroke-width="1.2"/>
-  <rect x="0" y="20" width="2.5" height="118" rx="1.25" fill="#7DD3D8" fill-opacity="0.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" width="960" height="160" fill="none">
+  <rect width="960" height="160" rx="12" fill="#0D1117"/>
+  <rect x="0.75" y="0.75" width="958.5" height="158.5" rx="11.25" stroke="#252B33" stroke-width="1.25"/>
+  <rect x="0" y="22" width="3" height="116" rx="1.5" fill="#06B6D4"/>
 
-  <!-- Header row -->
-  <text x="26" y="34" fill="#F0EEE9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2">Helix</text>
-  <text x="132" y="33" fill="#6E7681" font-family="-apple-system,sans-serif" font-size="12">·</text>
-  <text x="144" y="33" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="12">Local-first AI engineering platform</text>
+  <!-- Right divider & bespoke schematic -->
+  <line x1="744" y1="22" x2="744" y2="138" stroke="#1C2128" stroke-width="1"/>
+  
+      <g transform="translate(762, 24)" fill="none" stroke-linecap="round">
+        <path d="M18 32 C 46 32, 46 84, 74 84 C 102 84, 102 32, 130 32 C 148 32, 156 50, 166 58" stroke="#06B6D4" stroke-width="2" stroke-opacity="0.85"/>
+        <path d="M18 84 C 46 84, 46 32, 74 32 C 102 32, 102 84, 130 84 C 148 84, 156 66, 166 58" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.72"/>
+        <line x1="32" y1="42" x2="32" y2="74" stroke="#6E7681" stroke-opacity="0.5" stroke-width="1"/>
+        <line x1="60" y1="46" x2="60" y2="70" stroke="#6E7681" stroke-opacity="0.5" stroke-width="1"/>
+        <line x1="88" y1="46" x2="88" y2="70" stroke="#6E7681" stroke-opacity="0.5" stroke-width="1"/>
+        <line x1="116" y1="42" x2="116" y2="74" stroke="#6E7681" stroke-opacity="0.5" stroke-width="1"/>
+        <circle cx="74" cy="32" r="3" fill="#A78BFA"/>
+        <circle cx="74" cy="84" r="3" fill="#06B6D4"/>
+        <circle cx="166" cy="58" r="3.5" fill="#F0EEE9"/>
+      </g>
 
-  <text x="846" y="32" text-anchor="end" fill="#7DD3D8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.2">LOCAL AI</text>
-  <text x="934" y="33" text-anchor="end" fill="#B1BAC4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">Source ↗</text>
+  <!-- Left editorial content -->
+  <text x="26" y="34" fill="#06B6D4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.4">LOCAL AI</text>
+  <text x="724" y="34" text-anchor="end" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">View source ↗</text>
 
-  <line x1="26" y1="46" x2="934" y2="46" stroke="#1C2128" stroke-width="1"/>
+  <text x="26" y="61" fill="#F0EEE9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.25">Helix</text>
+  <text x="26" y="79" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">Local-first AI engineering platform</text>
 
-  <!-- Detailed description & architecture bullets -->
-  <text x="26" y="68" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="12.2">Autonomous developer workflows and codebase comprehension running privately on-device.</text>
-  <text x="26" y="89" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5">• Modular Python engine for multi-step engineering tasks and code understanding</text>
-  <text x="26" y="108" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5">• Zero lock-in to paid cloud APIs — built for local control and privacy</text>
+  <text x="26" y="99" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">Autonomous developer workflows &amp; code understanding on-device.</text>
+  <text x="26" y="114" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.4">Modular Python tooling with zero paid cloud API lock-in.</text>
 
-  <!-- Stack pills -->
-  <rect x="26" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="54.5" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Python</text><rect x="91" y="122" width="75" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="128.5" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Local LLM</text><rect x="174" y="122" width="144" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="246.0" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Autonomous Workflows</text>
+  <rect x="26" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="54.5" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Python</text><rect x="91" y="122" width="75" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="128.5" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Local LLM</text><rect x="174" y="122" width="75" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="211.5" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">Workflows</text>
 </svg>

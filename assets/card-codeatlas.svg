@@ -1,23 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 158" width="960" height="158" fill="none">
-  <rect width="960" height="158" rx="10" fill="#0D1117"/>
-  <rect x="0.75" y="0.75" width="958.5" height="156.5" rx="9.25" stroke="#252B33" stroke-width="1.2"/>
-  <rect x="0" y="20" width="2.5" height="118" rx="1.25" fill="#34D399" fill-opacity="0.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" width="960" height="160" fill="none">
+  <rect width="960" height="160" rx="12" fill="#0D1117"/>
+  <rect x="0.75" y="0.75" width="958.5" height="158.5" rx="11.25" stroke="#252B33" stroke-width="1.25"/>
+  <rect x="0" y="22" width="3" height="116" rx="1.5" fill="#10B981"/>
 
-  <!-- Header row -->
-  <text x="26" y="34" fill="#F0EEE9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2">CodeAtlas</text>
-  <text x="132" y="33" fill="#6E7681" font-family="-apple-system,sans-serif" font-size="12">·</text>
-  <text x="144" y="33" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="12">AI GitHub repository assistant</text>
+  <!-- Right divider & bespoke schematic -->
+  <line x1="744" y1="22" x2="744" y2="138" stroke="#1C2128" stroke-width="1"/>
+  
+      <g transform="translate(768, 22)" fill="none" stroke-linecap="round">
+        <rect x="8" y="8" width="152" height="100" rx="8" stroke="#21262D" stroke-width="1"/>
+        <line x1="8" y1="30" x2="160" y2="30" stroke="#1C2128" stroke-width="1"/>
+        <circle cx="22" cy="19" r="2.5" fill="#FB7185" fill-opacity="0.7"/>
+        <circle cx="32" cy="19" r="2.5" fill="#F59E0B" fill-opacity="0.7"/>
+        <circle cx="42" cy="19" r="2.5" fill="#10B981" fill-opacity="0.7"/>
+        <path d="M30 48 V88 M30 58 H54 M30 78 H64 M64 78 V88 H96" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.3"/>
+        <circle cx="30" cy="48" r="3.5" fill="#10B981"/>
+        <rect x="58" y="53" width="52" height="9" rx="4.5" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-opacity="0.5" stroke-width="0.8"/>
+        <rect x="70" y="73" width="66" height="9" rx="4.5" fill="#3B82F6" fill-opacity="0.18" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="0.8"/>
+        <rect x="102" y="86" width="40" height="8" rx="4" fill="#A78BFA" fill-opacity="0.2" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="0.8"/>
+      </g>
 
-  <text x="846" y="32" text-anchor="end" fill="#34D399" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.2">REPO INTELLIGENCE</text>
-  <text x="934" y="33" text-anchor="end" fill="#B1BAC4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">Source ↗</text>
+  <!-- Left editorial content -->
+  <text x="26" y="34" fill="#10B981" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1.4">REPO INTELLIGENCE</text>
+  <text x="724" y="34" text-anchor="end" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="500">View source ↗</text>
 
-  <line x1="26" y1="46" x2="934" y2="46" stroke="#1C2128" stroke-width="1"/>
+  <text x="26" y="61" fill="#F0EEE9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="17" font-weight="600" letter-spacing="-0.25">CodeAtlas</text>
+  <text x="26" y="79" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">AI GitHub repository assistant</text>
 
-  <!-- Detailed description & architecture bullets -->
-  <text x="26" y="68" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="12.2">Clones any repository, indexes its source tree, and turns it into queryable knowledge.</text>
-  <text x="26" y="89" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5">• Automated repo cloning and code indexing pipeline built for fast onboarding</text>
-  <text x="26" y="108" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.5">• Retrieval-Augmented Generation (RAG) for grounded Q&amp;A across unfamiliar repos</text>
+  <text x="26" y="99" fill="#C9D1D9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.8">Clones any repo, indexes its source tree &amp; answers via RAG.</text>
+  <text x="26" y="114" fill="#8B949E" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Inter,sans-serif" font-size="11.4">Built for turning sprawling codebases into clear onboarding Q&amp;A.</text>
 
-  <!-- Stack pills -->
-  <rect x="26" y="122" width="82" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="67.0" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">TypeScript</text><rect x="116" y="122" width="56" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="144.0" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">RAG</text><rect x="180" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#262C36" stroke-width="1"/><text x="208.5" y="136.5" text-anchor="middle" fill="#9DA7B3" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">GitHub</text>
+  <rect x="26" y="122" width="82" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="67.0" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">TypeScript</text><rect x="116" y="122" width="56" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="144.0" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">RAG</text><rect x="180" y="122" width="57" height="22" rx="11" fill="#13171F" stroke="#28303D" stroke-width="1"/><text x="208.5" y="136.5" text-anchor="middle" fill="#B1BAC4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10">GitHub</text>
 </svg>
